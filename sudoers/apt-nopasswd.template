@@ -1,0 +1,18 @@
+# Safe APT automation
+Cmnd_Alias APT_SAFE = \
+    /usr/bin/apt update, \
+    /usr/bin/apt upgrade -y, \
+    /usr/bin/apt autoremove -y, \
+    /usr/bin/apt clean
+
+# Service restart automation
+Cmnd_Alias SERVICE_SAFE = \
+    /bin/systemctl restart docker, \
+    /bin/systemctl restart NetworkManager
+
+# System cleanup
+Cmnd_Alias CLEANUP_SAFE = \
+    /usr/bin/journalctl --vacuum-time=7d, \
+    /usr/bin/journalctl --vacuum-size=100M
+
+YOUR_USERNAME ALL=(root) NOPASSWD: APT_SAFE, SERVICE_SAFE, CLEANUP_SAFE

@@ -1,0 +1,3 @@
+sudoers/apt-nopasswd
+*.log
+.DS_Store
