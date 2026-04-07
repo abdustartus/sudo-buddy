@@ -56,7 +56,7 @@ All operations are logged to `~/.local/logs/`.
 ## Quick Install
 
 ```bash
-git clone https://github.com/<user>/sudo-buddy
+git clone https://github.com/abdustartus/sudo-buddy
 cd sudo-buddy
 ./scripts/install-all.sh
 ```
